@@ -1,13 +1,14 @@
 {
- "updated": "2026-12-22 20:30 UTC",
- "points": 492,
+ "updated": "2026-12-23 20:03 UTC",
+ "points": 485,
  "submissions": 0,
  "pending": 0,
  "listed": {
-  "bay123": 239,
+  "bay123": 0,
   "cis": 0
  },
  "down": [
+  "bay123",
   "cis"
  ]
 }
